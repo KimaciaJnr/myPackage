@@ -1,0 +1,10 @@
+Metadata-Version: 2.1
+Name: myPackage
+Version: 0.1
+Summary: EDSA example python package
+License: MIT
+Requires-Dist: numpy
+
+## myPackage header
+
+This is my package
